@@ -149,3 +149,13 @@ const mahdis = new Mahdis();
     width="95%"
   />
 </p>
+
+---
+
+<p align="center">
+  <i>✨ Always learning, always building.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:00E58A&height=100&section=footer"/>
+</p>
