@@ -141,11 +141,11 @@ const mahdis = new Mahdis();
 
 ---
 
-<h2 align="center">🏆 GitHub Trophies</h2>
+<h2 align="center">📈 GitHub Activity Graph</h2>
 
 <p align="center">
   <img
-    src="https://gitshine.com/trophy?username=mahdiskalhor&theme=onestar&no-frame=true&no-bg=true&margin-w=8"
-    width="90%"
+    src="https://gitshine.com/graph?username=mahdiskalhor&bg_color=0D1117&color=C9D1D9&line=00E58A&point=00E58A&area=true&area_color=00E58A&hide_border=true"
+    width="95%"
   />
 </p>
