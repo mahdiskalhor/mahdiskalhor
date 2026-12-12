@@ -18,19 +18,16 @@ Building better web experiences.
 
 </div>
 
+<br/>
+
 
 ### 👩‍💻 About Me
 
-- 💻 I'm a **Frontend Developer** passionate about building modern and interactive web experiences.
-- ⚛️ I work with **React.js** to create dynamic and responsive user interfaces.
-- 🟢 I use **JavaScript** to bring ideas to life and build engaging web applications.
-- 🚀 I'm familiar with **Node.js** and enjoy exploring backend development.
-- 🌱 Always learning, improving, and exploring new technologies.
-- 🎯 My goal is to turn creative ideas into clean, functional, and meaningful digital experiences.
+- 💻 I'm a passionate Frontend Developer who enjoys building modern and user-friendly websites.
+- ⚡ I love turning creative ideas into interactive web experiences using JavaScript.
+- 🌱 I'm constantly learning and improving my frontend skills, currently exploring **React.js** and **Next.js**.
+- 🚀 I enjoy challenging myself, learning new technologies, and growing as a developer.
+- 🎯 Always curious, always learning, and always building something new.
 
-### 🛠️ Tech Stack
 
-**Languages & Technologies**
-
-JavaScript · React.js · Node.js · HTML5 · CSS3
 
