@@ -18,8 +18,7 @@ Building better web experiences.
 
 </div>
 
-<br/>
-
+---
 
 ### 👩‍💻 About Me
 
