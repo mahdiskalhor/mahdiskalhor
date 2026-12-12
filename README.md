@@ -145,7 +145,7 @@ const mahdis = new Mahdis();
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=mahdiskalhor&theme=onestar&no-frame=true&no-bg=true&margin-w=8"
+    src="https://gitshine.com/trophy?username=mahdiskalhor&theme=onestar&no-frame=true&no-bg=true&margin-w=8"
     width="90%"
   />
 </p>
