@@ -65,4 +65,13 @@ const mahdis = new Mahdis();
 - 🎯 Always curious, always learning, and always building something new.
 
 
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,nodejs,nextjs" />
+</p>
+
+
 
