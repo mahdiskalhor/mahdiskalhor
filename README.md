@@ -119,3 +119,22 @@ const mahdis = new Mahdis();
     </td>
   </tr>
 </table>
+
+
+---
+
+<h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=mahdiskalhor&show_icons=true&theme=github_dark&hide_border=true&title_color=00E58A&icon_color=00E58A"
+    height="180"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdiskalhor&layout=compact&theme=github_dark&hide_border=true&title_color=00E58A"
+    height="150"
+  />
+</p>
