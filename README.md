@@ -68,7 +68,6 @@ const mahdis = new Mahdis();
 
 ---
 
-## 🛠️ Tech Stack & Skills
 <h2 align="center">🛠️ Tech Stack & Skills</h2>
 
 <h3 align="center">🎨 Frontend Development</h3>
@@ -93,13 +92,15 @@ const mahdis = new Mahdis();
     </td>
   </tr>
   <tr>
+    <td></td>
+    <td></td>
     <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=react" width="45"/><br/>
       <b>React.js</b>
     </td>
     <td align="center" bgcolor="#161B22" width="130">
-      <img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br/>
-      <b>Next.js</b>
+      <img src="https://skillicons.dev/icons?i=nodejs" width="45"/><br/>
+      <b>Node.js</b>
     </td>
   </tr>
 </table>
