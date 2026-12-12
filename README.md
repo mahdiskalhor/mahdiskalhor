@@ -21,8 +21,6 @@ Building better web experiences.
 ---
 
 
----
-
 ### 👩‍💻 About Me
 
 ```javascript
