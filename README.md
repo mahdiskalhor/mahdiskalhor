@@ -67,10 +67,19 @@ const mahdis = new Mahdis();
 
 ---
 
-### 🛠️ Tech Stack
+
+## ⚡ Tech Stack & Skills
+
+### 🎨 Frontend Development
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,react,nodejs,nextjs" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react,nextjs" />
+</p>
+
+### 🧰 Tools & Platforms
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github" />
 </p>
 
 
