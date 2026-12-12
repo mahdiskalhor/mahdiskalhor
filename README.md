@@ -20,9 +20,12 @@ Building better web experiences.
 
 ---
 
+
+---
+
 ### 👩‍💻 About Me
 
-
+```javascript
 class Mahdis {
   constructor() {
     this.role = "Frontend Developer";
@@ -52,6 +55,7 @@ class Mahdis {
 }
 
 const mahdis = new Mahdis();
+```
 
 
 - 💻 I'm a passionate Frontend Developer who enjoys building modern and user-friendly websites.
