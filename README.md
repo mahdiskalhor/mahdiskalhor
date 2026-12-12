@@ -138,3 +138,14 @@ const mahdis = new Mahdis();
     height="150"
   />
 </p>
+
+---
+
+<h2 align="center">🏆 GitHub Trophies</h2>
+
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=mahdiskalhor&theme=onestar&no-frame=true&no-bg=true&margin-w=8"
+    width="90%"
+  />
+</p>
