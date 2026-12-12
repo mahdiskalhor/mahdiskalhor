@@ -93,15 +93,15 @@ const mahdis = new Mahdis();
   </tr>
   <tr>
     <td></td>
-    <td></td>
     <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=react" width="45"/><br/>
       <b>React.js</b>
     </td>
     <td align="center" bgcolor="#161B22" width="130">
-      <img src="https://skillicons.dev/icons?i=nodejs" width="45"/><br/>
-      <b>Node.js</b>
+      <img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br/>
+      <b>Next.js</b>
     </td>
+    <td></td>
   </tr>
 </table>
 
