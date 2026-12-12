@@ -22,6 +22,38 @@ Building better web experiences.
 
 ### 👩‍💻 About Me
 
+
+class Mahdis {
+  constructor() {
+    this.role = "Frontend Developer";
+
+    this.skills = [
+      "JavaScript",
+      "React.js",
+      "Node.js"
+    ];
+
+    this.currentFocus = [
+      "Learning Next.js",
+      "Improving Frontend Skills",
+      "Building Modern Web Experiences"
+    ];
+
+    this.interests = [
+      "Creative Web Development",
+      "Clean Code",
+      "Learning New Technologies"
+    ];
+  }
+
+  motto() {
+    return "Turning Ideas Into Reality.";
+  }
+}
+
+const mahdis = new Mahdis();
+
+
 - 💻 I'm a passionate Frontend Developer who enjoys building modern and user-friendly websites.
 - ⚡ I love turning creative ideas into interactive web experiences using JavaScript.
 - 🌱 I'm constantly learning and improving my frontend skills, currently exploring **React.js** and **Next.js**.
