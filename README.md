@@ -69,72 +69,52 @@ const mahdis = new Mahdis();
 ---
 
 ## 🛠️ Tech Stack & Skills
+<h2 align="center">🛠️ Tech Stack & Skills</h2>
 
-### 🎨 Frontend Development
+<h3 align="center">🎨 Frontend Development</h3>
 
-<table>
+<table align="center">
   <tr>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=html" width="45"/><br/>
       <b>HTML5</b>
     </td>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=css" width="45"/><br/>
       <b>CSS3</b>
     </td>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=js" width="45"/><br/>
       <b>JavaScript</b>
     </td>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=tailwind" width="45"/><br/>
       <b>Tailwind CSS</b>
     </td>
   </tr>
   <tr>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=react" width="45"/><br/>
       <b>React.js</b>
     </td>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br/>
       <b>Next.js</b>
     </td>
   </tr>
 </table>
 
-### ⚙️ Tools & Platforms
+<h3 align="center">⚙️ Tools & Platforms</h3>
 
-<table>
+<table align="center">
   <tr>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=git" width="45"/><br/>
       <b>Git</b>
     </td>
-    <td align="center" bgcolor="#161B22">
+    <td align="center" bgcolor="#161B22" width="130">
       <img src="https://skillicons.dev/icons?i=github" width="45"/><br/>
       <b>GitHub</b>
     </td>
   </tr>
 </table>
-
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=mahdiskalhor&show_icons=true&theme=github_dark&hide_border=true&title_color=00E58A&icon_color=00E58A"
-    height="180"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahdiskalhor&layout=compact&theme=github_dark&hide_border=true&title_color=00E58A"
-    height="150"
-  />
-</p>
-
-
